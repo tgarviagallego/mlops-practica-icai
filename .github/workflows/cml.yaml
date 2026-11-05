@@ -141,6 +141,9 @@ jobs:
 
       - name: Deploy to GKE
         run: |
+         # Workaround for a bug of gcloud CLI
+         unset CLOUDSDK_AUTH_CREDENTIAL_FILE_OVERRIDE
+
          # Despliegue de la API
          kubectl apply -f api-deployment.yaml
          kubectl apply -f api-service.yaml
