@@ -137,7 +137,7 @@ jobs:
           severity: 'CRITICAL'
 
       - name: Push Web Docker Image
-        run: docker push ${{ env-IMAGE_WEB }} 
+        run: docker push ${{ env.IMAGE_WEB }} 
 
       - name: Deploy to GKE
         run: |
