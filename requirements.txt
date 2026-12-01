@@ -8,3 +8,5 @@ seaborn
 pathspec<0.12
 Flask
 streamlit
+dagshub
+prometheus-client
